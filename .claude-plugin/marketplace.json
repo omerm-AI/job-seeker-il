@@ -1,0 +1,7 @@
+{
+  "name": "job-seeker-il",
+  "owner": { "name": "Omer Mayost (mAind)" },
+  "plugins": [
+    { "name": "job-seeker-il", "source": "./", "description": "ערכת סקילים למחפשי עבודה בישראל" }
+  ]
+}
