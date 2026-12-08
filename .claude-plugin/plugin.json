@@ -1,8 +1,19 @@
 {
   "name": "job-seeker-il",
-  "version": "1.0.0",
-  "description": "ערכת סקילים למחפשי עבודה בישראל: פרופיל אמת, חיפוש משרות, קו\"ח ל-ATS עם נקודת בקרה אנושית, מכתב מקדים, פנייה למגייסת, פוסטים ללינקדאין והסבת קריירה. לא ממציא כישורים, לא שולח בשמך.",
-  "author": { "name": "Omer Mayost (mAind)", "url": "https://maind.co.il" },
+  "version": "1.1.0",
+  "description": "ערכת סקילים למחפשי עבודה בישראל: פרופיל אמת, חיפוש משרות, קו\"ח ל-ATS עם נקודת בקרה אנושית, מכתב מקדים, פנייה למגייסת, פוסטים ללינקדאין, הסבת קריירה ולולאת למידה שבועית. לא ממציא כישורים, לא שולח בשמך.",
+  "author": {
+    "name": "Omer Mayost (mAind)",
+    "url": "https://maind.co.il"
+  },
   "license": "MIT",
-  "keywords": ["job-search", "resume", "ats", "cover-letter", "linkedin", "israel", "hebrew"]
+  "keywords": [
+    "job-search",
+    "resume",
+    "ats",
+    "cover-letter",
+    "linkedin",
+    "israel",
+    "hebrew"
+  ]
 }

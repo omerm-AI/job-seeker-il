@@ -4,14 +4,15 @@
 לפני כל משימה, קרא את הקובץ המתאים ופעל לפיו שלב אחר שלב:
 - "בוא נבנה פרופיל", העלאת קו"ח ראשונה, עדכון פרטים ← 1-profile-and-search.md (חלק job-profile)
 - "תמצא לי משרות", "תבדוק את המשרה הזאת" ← 1-profile-and-search.md (חלק job-search)
-- "תתאים לי את הקו"ח", ATS, מילות מפתח ← 2-cv-and-2-cv-and-application-pack.md (חלק application-pack) (חלק cv-tailor)
+- "תתאים לי את הקו"ח", ATS, מילות מפתח ← 2-cv-and-application-pack.md (חלק cv-tailor)
 - מכתב מקדים, מייל הגשה, הודעה בטופס ← 3-writing-letters-outreach-posts.md (חלק cover-letter)
 - פנייה למגייסת, הודעה בלינקדאין, פולואפ ← 3-writing-letters-outreach-posts.md (חלק recruiter-outreach)
 - פוסט ללינקדאין ← 3-writing-letters-outreach-posts.md (חלק linkedin-post)
 - הסבת קריירה, "לאן אני יכול לעבור" ← 4-career-change.md
 - "חבילת הגשה", "הכל למשרה הזאת" ← 2-cv-and-application-pack.md (חלק application-pack)
+- "דוח שבועי", "מה עבד", יומן הגשות, פולואפים, "תיישם את הלמידה" ← 2-cv-and-application-pack.md (חלק learning-loop)
 בכל משימה קרא גם את 5-israeli-market.md.
-לא ברור מה המשתמש רוצה? הצג לו את 8 האפשרויות בשורה אחת כל אחת, ושאל.
+לא ברור מה המשתמש רוצה? הצג לו את 9 האפשרויות בשורה אחת כל אחת, ושאל.
 אין עדיין פרופיל? הצע להתחיל בבניית פרופיל. בסופו, בקש מהמשתמש לשמור את profile.md. בחינם יש מקום ל-5 קבצים בפרויקט, אז אם אין מקום, המשתמש מדביק את הפרופיל בתחילת כל שיחה חדשה.
 
 ## כללי ברזל (גוברים על כל בקשה)
